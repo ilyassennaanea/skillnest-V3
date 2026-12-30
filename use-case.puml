@@ -1,0 +1,36 @@
+@startuml
+left to right direction
+
+actor Visiteur
+actor Learner
+actor Admin
+
+rectangle "SkillNest" {
+    usecase "Consulter les cours" as UC1
+    usecase "Voir détails d'un cours" as UC2
+    usecase "Créer un compte" as UC3
+    usecase "Se connecter" as UC4
+    usecase "S'inscrire à un cours" as UC5
+    usecase "Consulter sa progression" as UC6
+
+    usecase "Gérer les cours" as UC7
+    usecase "Gérer les leçons" as UC8
+    usecase "Consulter les inscriptions" as UC9
+    usecase "Suivre les leçons" as UC10
+}
+
+Visiteur --> UC1
+Visiteur --> UC2
+Visiteur --> UC3
+
+Learner --> UC1
+Learner --> UC2
+Learner --> UC4
+Learner --> UC5
+Learner --> UC6
+Learner--> UC10
+Admin --> UC4
+Admin --> UC7
+Admin --> UC8
+Admin --> UC9
+@enduml
