@@ -22,7 +22,6 @@ rectangle "SkillNest" {
 Visiteur --> UC1
 Visiteur --> UC2
 Visiteur --> UC3
-
 Learner --> UC1
 Learner --> UC2
 Learner --> UC4

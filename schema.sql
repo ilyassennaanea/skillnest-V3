@@ -32,15 +32,6 @@ CREATE TABLE courses (
         ON DELETE RESTRICT
         ON UPDATE CASCADE
 );
-create table lessons(
-    id int auto_increment primary key,
-    title varchar(150) not null,
-    position int not null ,
-    course_id int not null,
-    foreign key(course_id)
-    references courses(id)
-    on delete cascade
-);
 
 CREATE TABLE users (
     id INT AUTO_INCREMENT PRIMARY KEY,

@@ -1,20 +1,20 @@
 services:
   database:
     image: mysql:8.4
-    container_name: skillnest-db
+    container_name: skillnest-v3-db
     environment:
       MYSQL_ROOT_PASSWORD: root
       MYSQL_DATABASE: skillnest
     ports:
-      - "3306:3306"
+      - "3308:3306"
     volumes:
       - skillnest_data:/var/lib/mysql
 
   php:
     build: .
-    container_name: skillnest-php
+    container_name: skillnest-v3-php
     ports:
-      - "8080:80"
+      - "8082:80"
     volumes:
       - ./src:/var/www/html
     depends_on:
